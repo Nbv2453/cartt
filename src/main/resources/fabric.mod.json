@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autocart",
+  "version": "${version}",
+  "name": "Auto Cart",
+  "description": "Schiesse mit dem Bogen: Die Mod setzt dort, wo der Pfeil landet, Schienen und Loren. Reine Client-Mod, funktioniert auf jedem Server.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autocart.client.AutoCartClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
